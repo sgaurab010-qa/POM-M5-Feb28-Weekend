@@ -1,0 +1,119 @@
+Open the browser
+launch the application
+validate whether the homepage is visible or not
+click on login
+enter invalid email_id and password
+click on login button
+validate the error msg
+close the browser
+
+--------------------------------------------------------------
+
+Open the browser
+launch the application
+validate whether the homepage is visible or not
+click on login
+enter valid email_id and password
+click on login button
+validate whether logout is visible or not(because, logout appears only incase of successfull login)
+Hover to computers
+click on desktops
+sort by - low to high
+view as - list
+page down scroll once(because simple comp will be visible)
+click on simple computer
+select the processor
+click on add to cart
+scroll back to the start of the application
+click on shopping cart
+select the country
+enter the postal code
+click on checkbox(terms and condition)
+click on checkout
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
